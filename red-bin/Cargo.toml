@@ -1,0 +1,20 @@
+[package]
+name = "red"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "red"
+path = "src/main.rs"
+
+[dependencies]
+red-core = { path = "../red-core" }
+red-sdk = { path = "../red-sdk" }
+red-shell = { path = "../red-shell" }
+red-apps = { path = "../red-apps" }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }

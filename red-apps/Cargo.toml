@@ -1,0 +1,10 @@
+[workspace]
+members = [
+    "file-manager",
+    "terminal",
+    "text-editor",
+    "calculator",
+    "browser",
+    "app-manager",
+    "registry",
+]

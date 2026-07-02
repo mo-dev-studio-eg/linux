@@ -1,0 +1,19 @@
+[package]
+name = "red-registry"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+red-core = { path = "../../red-core" }
+red-sdk = { path = "../../red-sdk" }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+uuid = { workspace = true }
+
+[lib]
+name = "red_registry"
