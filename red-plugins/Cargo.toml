@@ -1,0 +1,12 @@
+[package]
+name = "red-plugins"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[workspace]
+members = [
+    "shell-desktop",
+    "theme-default",
+]

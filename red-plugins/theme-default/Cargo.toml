@@ -1,0 +1,9 @@
+[package]
+name = "red-theme-default"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+red-core = { path = "../../red-core" }
